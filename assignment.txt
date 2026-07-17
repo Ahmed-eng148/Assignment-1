@@ -1,0 +1,21 @@
+1. forEach vs for..of
+(forEach only works on arrays and can't be stopped with break) 
+(for...of works on any iterable (arrays, strings, maps...) and supports break and await)
+(I use for...of when I need to exit the loop early or use async/await inside it)
+
+-----------------------------------------------------------------------------------------------------------------
+2. Hoisting and TDZ
+(Hoisting means declarations are moved to the top of their scope before the code runs)
+-------------------------------------------------------------------------------------------------------------
+3.
+== it compare between the two values .
+=== it compre the value and the datatype.
+-----------------------------------------------------------------------------------------------------------------
+4. try-catch and async
+try-catch lets you catch errors instead of letting the program crash.
+In async functions, if a promise rejects, it behaves like a thrown error
+----------------------------------------------------------------------------------------------------------------
+5. Type conversion vs coercion
+Conversion: you manually change the type yourself.
+Coercion: JS automatically changes the type without you asking.
+------------------------------------------------------------------------------------------------------------------
